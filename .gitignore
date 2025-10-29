@@ -1,0 +1,23 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Visual Studio
+.vscode/
+*.vcxproj*
+*.suo
+*.user
+Debug/
+Release/
+
+# macOS
+.DS_Store
+
+# Build directories
+build/
+bin/
